@@ -1,6 +1,6 @@
 # Configure & Secure a Home Router
 
-> Developed by **Ahmed Medhat**
+> Team: **Ahmed Medhat - Mohammed Haythem - Sana Muhammed**
 
 <div align="center">
   <img src="./public/home-network-topology.png" alt="Home Network Topology" width="600" />
